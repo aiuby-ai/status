@@ -1,0 +1,76 @@
+/* AIUBY Violet theme for Upptime. Values from the AIUBY design tokens. */
+:root {
+  --body-background-color: #08070d;
+  --body-text-color: #f6f4ff;
+  --card-background-color: #121019;
+  --card-border-color: #342a43;
+  --nav-background-color: #08070d;
+  --nav-border-bottom-color: #342a43;
+  --nav-current-border-bottom-color: #b69aff;
+  --down-border-left-color: #ff5c7a;
+  --down-background-color: #3a1020;
+  --down-color-color: #ff8fa3;
+  --degraded-border-left-color: #f7c948;
+  --degraded-color-color: #f7c948;
+  --up-border-left-color: #3fd9a8;
+  --up-color-color: #3fd9a8;
+  --tag-color: #08070d;
+  --tag-up-background-color: #3fd9a8;
+  --tag-down-background-color: #ff5c7a;
+  --tag-degraded-background-color: #f7c948;
+  --change-background-color: #b69aff;
+  --error-button-border-color: #8f6dff;
+  --error-button-background-color: #b69aff;
+  --error-button-color: #08070d;
+  --submit-button-border-color: #8f6dff;
+  --submit-button-background-color: #b69aff;
+  --submit-button-color: #08070d;
+  --code-background-color: #181324;
+  --code-color: #d2c2ff;
+  --graph-opacity: 0.9;
+  --graph-filter: hue-rotate(110deg) saturate(1.2);
+  color-scheme: dark;
+}
+
+html body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(60rem 28rem at 50% -10rem, rgba(143, 109, 255, 0.22), transparent 70%),
+    #08070d;
+  background-attachment: fixed;
+}
+
+html body h1,
+html body h2 {
+  font-weight: 300;
+  letter-spacing: -0.02em;
+}
+
+html body h1 strong {
+  color: #b69aff;
+  font-weight: 500;
+}
+
+html body nav .logo img {
+  height: 1.75rem;
+  border-radius: 0;
+}
+
+html body nav a:hover,
+html body nav a:focus-visible {
+  color: #d2c2ff;
+}
+
+html body article {
+  border-radius: 0.6rem;
+  transition: border-color 160ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+html body article.link:hover {
+  border-color: #9a7cff;
+}
+
+html body a:focus-visible {
+  outline: 2px solid #b69aff;
+  outline-offset: 2px;
+}
