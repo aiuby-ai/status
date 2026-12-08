@@ -21,12 +21,12 @@ skipPoweredByReadme: false
 status-website:
   cname: status.aiuby.com
   name: AIUBY Status
-  logoUrl: /aiuby-logo.svg
+  logoUrl: https://status.aiuby.com/aiuby-logo.svg
   logoHref: https://aiuby.com
   hideNavTitle: true
-  favicon: /aiuby-icon-192.png
-  faviconSvg: /aiuby-icon.svg
-  themeUrl: /aiuby-theme.css
+  favicon: https://status.aiuby.com/aiuby-icon-192.png
+  faviconSvg: https://status.aiuby.com/aiuby-icon.svg
+  themeUrl: https://status.aiuby.com/aiuby-theme.css
   introTitle: "**AIUBY** system status"
   introMessage: "Live availability of the AIUBY website, platform, documentation and public API. Checks run every 5 minutes from outside our infrastructure."
   navbar:
