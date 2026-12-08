@@ -1,31 +1,41 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: aiuby-ai
+repo: status
 
+# Public endpoints only. No credentials, no internal hosts.
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://aiuby.com
+  - name: Platform
+    url: https://aiuby.com/api/health
+  - name: Documentation
+    url: https://aiuby.com/docs
+  - name: Public API v1
+    url: https://aiuby.com/api/v1/openapi.json
+
+# Keep the repository settings managed by hand.
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+skipPoweredByReadme: false
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.aiuby.com
+  name: AIUBY Status
+  logoUrl: /aiuby-logo.svg
+  logoHref: https://aiuby.com
+  hideNavTitle: true
+  favicon: /aiuby-icon-192.png
+  faviconSvg: /aiuby-icon.svg
+  themeUrl: /aiuby-theme.css
+  introTitle: "**AIUBY** system status"
+  introMessage: "Live availability of the AIUBY website, platform, documentation and public API. Checks run every 5 minutes from outside our infrastructure."
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: aiuby.com
+      href: https://aiuby.com
+    - title: Docs
+      href: https://aiuby.com/docs
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+i18n:
+  footer: "Monitored with [Upptime](https://upptime.js.org). © AIUBY"
